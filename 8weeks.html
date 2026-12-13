@@ -623,9 +623,13 @@
     /* 響應式設計 */
     @media (max-width: 768px) {
       nav ul {
-        gap: 16px;
+        gap: 10px;
         font-size: 12px;
+        flex-wrap: nowrap;
+        white-space: nowrap;
       }
+      nav .logo { white-space: nowrap; font-size: 16px; }
+      nav .btn { padding: 8px 10px; white-space: nowrap; }
 
       .hero .container {
         grid-template-columns: 1fr;
@@ -836,7 +840,7 @@
           <h3>✓ ACE 陪伴式教練</h3>
           <ul>
             <li>週週調整課表</li>
-            <li>24 小時內回覆</li>
+            <li>LINE 每日 09:00–22:00 依序回覆</li>
             <li>每週數據評估</li>
             <li>飲食指導 + 外食策略</li>
             <li>困難時有人推你</li>
@@ -900,7 +904,13 @@
           </div>
 
           <div style="margin-bottom: 20px; padding: 12px; background: white; border-radius: 6px; font-size: 12px; color: #666; line-height: 1.6; border: 1px solid #ddd;">
-            比方案 A 多 NT$3,000，但多了綠茶 + App 追蹤工具 + 教練數據回饋。整個過程你不是自己在撐，教練看得到你每天吃什麼、體重怎麼走。
+            比方案 A 多 NT$3,000，但多了綠茶 + App 追蹤工具 + 教練數據回饋。整個過程你不是自己在撐，教練看得到你每天吃什麼、體重怎麼走。綠茶為選配輔助，不取代飲食、運動與生活習慣管理。
+          </div>
+
+          <div style="text-align: center;">
+            <div style="font-size: 24px; font-weight: 700; color: #1e5ba8; margin-bottom: 4px;">NT$13,800</div>
+            <div style="font-size: 12px; color: #999; margin-bottom: 20px;">8 週</div>
+            <a href="https://line.me/ti/p/@xne2322x" target="_blank" class="btn btn-primary" style="width: 100%; display: inline-block; box-sizing: border-box;">了解方案 B</a>
           </div>
         </div>
 
@@ -967,7 +977,7 @@
             <li>✓ 飲食配合優化</li>
             <li>✓ 開始看到體態視覺變化</li>
           </ul>
-          <div class="program-outcome">預期成果：體重掉 1.5-2kg，體脂明顯下降</div>
+          <div class="program-outcome">預期成果：多數學員會先看到體態與習慣變化；實際幅度因人而異，不保證固定公斤數</div>
         </div>
 
         <div class="program-phase">
@@ -987,7 +997,7 @@
             <li>✓ 蛋白質高峰期</li>
             <li>✓ 建立長期習慣</li>
           </ul>
-          <div class="program-outcome">預期成果：累積掉 4-6kg，體脂掉 3-5%，體態明顯改變</div>
+          <div class="program-outcome">預期成果：建立可長期維持的飲食與活動習慣；實際變化因人而異，不保證固定公斤數或體脂率</div>
         </div>
       </div>
 
@@ -1025,8 +1035,8 @@
           <p>不規定課表、不強制運動。根據你的時間和體感，給個性化的建議和影片指導。</p>
         </div>
         <div class="support-card">
-          <h3>全天候支持</h3>
-          <p>飲食問題、執行困難、心理建設，所有疑問都有人聽。不是固定回覆時間，而是隨時在。</p>
+          <h3>每日陪跑支持</h3>
+          <p>飲食問題、執行困難、心理建設，都可以在 LINE 留言。LINE 每日 09:00–22:00 依序回覆；你每天回報，我每天看狀態並調整方向。</p>
         </div>
         <div class="support-card">
           <h3>8 週後的陪伴</h3>
@@ -1233,7 +1243,7 @@
         <a href="https://line.me/ti/p/@xne2322x" target="_blank" class="btn btn-large btn-white">申請免費評估 →</a>
         <button class="btn btn-large btn-outline">詳細了解</button>
       </div>
-      <p class="cta-footer">立即加入 LINE@，我會在 24 小時內回覆你</p>
+      <p class="cta-footer">立即加入 LINE@，每日 09:00–22:00 依序回覆</p>
     </div>
   </section>
 
@@ -1250,7 +1260,7 @@
       </div>
       <div>
         <h4>聯絡</h4>
-        <div>Instagram: @acefit1108<br/>LINE@: @xne2322x<br/><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f9959c9e9c979dd7959097c8c8c9c1b99e94989095d79a9694">[email&#160;protected]</a></div>
+        <div>Instagram: @acefit1108<br/>LINE@: @xne2322x<br/><a href="mailto:acefit1108@gmail.com" style="color: #cfe6ff; text-decoration: none;">acefit1108@gmail.com</a></div>
       </div>
       <div>
         <h4>資源</h4>
